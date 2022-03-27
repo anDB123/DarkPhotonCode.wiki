@@ -2,6 +2,8 @@
 
 2. Limitation for this project was investigating interference. 
 
+The interference is generated with the command 
+
 Interference - An event where photons turn into dark photons and vice versa.
 
 As the running coupling gets small, the interference dominates. This means that generate interference.
